@@ -1,0 +1,22 @@
+ENGAGEMENT PROPENSITY MODEL SUMMARY
+========================================
+
+best_model: Gradient Boosting
+test_auc: 0.9578184523809524
+top_decile_lift: 3.3066666666666666
+score_correlation: 0.8182852051661672
+total_features: 38
+dataset_size: 10000
+
+FEATURE IMPORTANCE TOP 10:
+------------------------------
+ 1. engagement_rate           | 0.4437
+ 2. session_frequency         | 0.1148
+ 3. sessions_per_day          | 0.1067
+ 4. avg_scroll_depth_pct      | 0.0796
+ 5. video_completion_rate     | 0.0750
+ 6. content_depth_score       | 0.0689
+ 7. days_since_last_activity  | 0.0435
+ 8. total_comments            | 0.0102
+ 9. activity_recency_score    | 0.0097
+10. registration_days         | 0.0083
